@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hotel Booking Interface</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>StayEasy Hotels</h1>
+        <p>Find your comfortable stay</p>
+    </header>
+
+    <main>
+        <section class="panel">
+            <h2>Search rooms</h2>
+            <form id="search">
+                <label>
+                    Destination
+                    <select id="city">
+                        <option value="">All cities</option>
+                        <option>Coimbatore</option>
+                        <option>Chennai</option>
+                        <option>Ooty</option>
+                    </select>
+                </label>
+
+                <label>
+                    Check-in
+                    <input type="date" id="from" required>
+                </label>
+
+                <label>
+                    Check-out
+                    <input type="date" id="to" required>
+                </label>
+
+                <label>
+                    Guests
+                    <input type="number" id="guests" min="1" max="4" value="2" required>
+                </label>
+
+                <button>Search</button>
+            </form>
+            <p id="message" role="status"></p>
+        </section>
+
+        <section>
+            <h2>Available rooms</h2>
+            <div id="rooms" class="grid"></div>
+        </section>
+
+        <section class="panel" id="booking" hidden>
+            <h2>Complete booking</h2>
+            <p id="summary"></p>
+            <form id="reserve">
+                <label>
+                    Guest name
+                    <input id="name" required maxlength="60">
+                </label>
+
+                <label>
+                    Email
+                    <input type="email" id="email" required>
+                </label>
+
+                <button>Confirm booking (demo)</button>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>My bookings</h2>
+            <div id="history"></div>
+        </section>
+    </main>
+
+    <footer>Academic demo only. No real rooms or payments.</footer>
+    <script src="js/app.js"></script>
+</body>
+</html>
